@@ -1,6 +1,6 @@
 - [X] Abstract the content and store in a config file
 - [X] Replace slider with a "star" rating input
-- [ ] Make and integrate an about page on which to put Luomus/UH/HelLO/Koneen säätiö branding in some way TBD
+- [X] Make and integrate an about page on which to put Luomus/UH/HelLO/Koneen säätiö branding in some way TBD
 - [ ] Decide on the app name/domain name
 - [ ] Write and integrate an FAQ
 - [ ] Write and integrate a user survey
