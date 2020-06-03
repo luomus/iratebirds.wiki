@@ -4,3 +4,4 @@
 - [ ] Decide on the app name/domain name
 - [ ] Write and integrate an FAQ
 - [ ] Write and integrate a user survey
+- [ ] Implement database backup
