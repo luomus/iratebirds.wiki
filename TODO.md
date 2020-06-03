@@ -6,3 +6,4 @@
 - [ ] Write and integrate a user survey
 - [ ] Implement database backup
 - [ ] Set expiry for cookie
+- [ ] rebuild static pages in vue.js
