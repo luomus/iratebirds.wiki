@@ -5,3 +5,4 @@
 - [ ] Write and integrate an FAQ
 - [ ] Write and integrate a user survey
 - [ ] Implement database backup
+- [ ] Set expiry for cookie
